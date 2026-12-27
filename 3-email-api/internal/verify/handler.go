@@ -65,6 +65,6 @@ func (h *Handler) verify(w http.ResponseWriter, r *http.Request) {
 }
 
 func writeJSON(w http.ResponseWriter, data any) {
-	w.Header().Set("Content-Type", "application/type")
+	w.Header().Set("Content-Type", "application/json")
 	json.NewEncoder(w).Encode(data)
 }
