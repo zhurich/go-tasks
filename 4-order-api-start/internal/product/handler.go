@@ -25,7 +25,6 @@ func (h *Handler) create(w http.ResponseWriter, r *http.Request) {
 		res.Error(w, http.StatusBadRequest, err.Error())
 		return
 	}
-	res.JSON(w, http.StatusOK, body)
 
 	p := Product{
 		Name:        body.Name,
